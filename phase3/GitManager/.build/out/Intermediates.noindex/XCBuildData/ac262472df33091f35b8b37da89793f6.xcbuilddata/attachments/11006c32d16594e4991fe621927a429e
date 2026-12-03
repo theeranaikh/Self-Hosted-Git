@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManager-primary.dia",
+    "emit-module-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManager-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManager-primary-emit-module.dia",
+    "pch" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManager-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManager-primary.swiftdeps"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/AppState.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/AppState~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/GitManagerApp.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitManagerApp~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Models/GiteaModels.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaModels~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GitRemoteService.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GitRemoteService~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GiteaAPI.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/GiteaAPI~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/KeychainService.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/KeychainService~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/ContentView.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RemoteSwitcherView.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RemoteSwitcherView~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RepoListView.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/RepoListView~partial.swiftmodule"
+  },
+  "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/SettingsView.swift" : {
+    "const-values" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/out/Intermediates.noindex/GitManager.build/Debug/GitManager-p.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  }
+}

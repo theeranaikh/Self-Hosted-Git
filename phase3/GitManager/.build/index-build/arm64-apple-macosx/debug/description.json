@@ -1,0 +1,332 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.GitManager-arm64-apple-macosx-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/sources",
+      "importPath" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/GitManagerApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Models/GiteaModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GitRemoteService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GiteaAPI.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/KeychainService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RemoteSwitcherView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RepoListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "GitManager",
+      "moduleOutputPath" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/Modules/GitManager.swiftmodule",
+      "objects" : [
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/AppState.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/GitManagerApp.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/GiteaModels.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/GitRemoteService.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/GiteaAPI.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/KeychainService.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/ContentView.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/RemoteSwitcherView.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/RepoListView.swift.o",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/SettingsView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "GitManager_main",
+        "-swift-version",
+        "5",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "gitmanager"
+      ],
+      "outputFileMapPath" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/Modules/GitManager.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/AppState.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/GitManagerApp.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Models/GiteaModels.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GitRemoteService.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GiteaAPI.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/KeychainService.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/ContentView.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RemoteSwitcherView.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RepoListView.swift",
+        "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/SettingsView.swift"
+      ],
+      "tempsPath" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "GitManager" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "GitManager",
+      "-package-name",
+      "gitmanager",
+      "-c",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/AppState.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/GitManagerApp.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Models/GiteaModels.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GitRemoteService.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GiteaAPI.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/KeychainService.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/ContentView.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RemoteSwitcherView.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RepoListView.swift",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/SettingsView.swift",
+      "-I",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "GitManager_main",
+      "-swift-version",
+      "5",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "gitmanager",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "GitManager" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : [
+      {
+
+      }
+    ]
+  },
+  "writeCommands" : {
+    "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/GitManagerApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Models/GiteaModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GitRemoteService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/GiteaAPI.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Services/KeychainService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RemoteSwitcherView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/RepoListView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/GitManager/Views/SettingsView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/GitManager.build/sources"
+    },
+    "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/amdim/workspace/Self-Hosted-Git/phase3/GitManager/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
