@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  gitea-local:
+    image: gitea/gitea:latest
+    container_name: gitea-local
+    restart: unless-stopped
+    environment:
+      - USER_UID=1000
+      - USER_GID=1000
+      - GITEA__database__DB_TYPE=sqlite3
+      - GITEA__database__PATH=/data/gitea/gitea.db
+      - GITEA__server__DOMAIN=localhost
+      - GITEA__server__ROOT_URL=http://localhost:3000
+      - GITEA__server__HTTP_PORT=3000
+      - GITEA__server__SSH_PORT=2222
+      - GITEA__service__DISABLE_REGISTRATION=true
+      - GITEA__service__REQUIRE_SIGNIN_VIEW=false
+      - GITEA__security__SECRET_KEY=${LOCAL_SECRET_KEY}
+      - GITEA__security__INTERNAL_TOKEN=${LOCAL_INTERNAL_TOKEN}
+    volumes:
+      - gitea_local_data:/data
+    ports:
+      - "3000:3000"
+      - "2222:22"
+
+volumes:
+  gitea_local_data:
