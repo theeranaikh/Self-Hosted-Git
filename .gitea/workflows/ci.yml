@@ -1,0 +1,10 @@
+name: CI
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check runner
+        run: echo "Runner is working!"
+      - name: System info
+        run: uname -a
